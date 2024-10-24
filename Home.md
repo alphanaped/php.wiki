@@ -26,3 +26,7 @@ https://www.youtube.com/watch?v=SqTdHCTWqks&pp=ygUDcGhw
 ## Upgrade from PHP 7 to PHP 8 Version
 `php -v`
 `sudo apt upgrade php`
+
+# Find and Configure php.ini
+## search first the php.ini file location
+`php -i | grep 'php.ini'`
