@@ -21,3 +21,8 @@
 
 Laravel
 https://www.youtube.com/watch?v=SqTdHCTWqks&pp=ygUDcGhw
+
+# PHP Installation and Upgradation
+## Upgrade from PHP 7 to PHP 8 Version
+`php -v`
+`sudo apt upgrade php`
